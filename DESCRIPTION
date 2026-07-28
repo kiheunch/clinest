@@ -1,0 +1,30 @@
+Package: clinest
+Title: Clinical Trial Statistical Estimation Utilities
+Version: 0.1.0
+Authors@R:
+    person("Ki Heun", "Chung", , "khchung0719@gmail.com", role = c("aut", "cre"))
+Description: Provides lightweight, standalone functions for the statistical
+    estimates that clinical reporting relies on, each returning the point
+    estimate, its confidence interval, and a p-value as a plain data frame.
+    Includes multiple imputation pooling following Rubin (1987)
+    <doi:10.1002/9780470316696> and Barnard and Rubin (1999)
+    <doi:10.1093/biomet/86.4.948>. The package does not impose any specific
+    framework, package ecosystem, or dependency stack, allowing integration
+    across a wide range of R workflows.
+License: MIT + file LICENSE
+URL: https://github.com/kiheunch/clinest
+BugReports: https://github.com/kiheunch/clinest/issues
+Depends:
+    R (>= 4.1)
+Imports:
+    stats
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Suggests:
+    knitr,
+    mice,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
