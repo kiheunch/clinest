@@ -19,8 +19,8 @@ worked around for the others. There is also a learning curve to absorb before an
 affect downstream is daunting, especially when you need to comeback to the analyses after years, be it DSMB review or information request.
 
 **clinest** takes the other route. It drops into an existing workflow wherever it is needed, and it returns 
-the result in plain sight instead of behind a modeling interface or fancy object class. When you come back, you would only need to look at the
-change-log of that specific function.
+the result in plain sight instead of behind a modeling interface or fancy object class. Something you can casually remember
+when needed, use a single function without affecting your entire workflow, and call it a day.
 
 Design choices are:
 
