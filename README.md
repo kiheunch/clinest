@@ -7,30 +7,32 @@
 [![R-CMD-check](https://github.com/kiheunch/clinest/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kiheunch/clinest/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
-**clinest** is a small, dependency-free collection of statistical estimators for
-clinical reporting. Each function takes numbers that are already in hand
-(estimates, standard errors, counts) and returns a plain data frame with the
-point estimate, its confidence interval, and a p-value. That is the entire
-contract.
+**clinest** is a small, dependency-free collection of functions for calculating
+results for clinical reporting. Each functions are designed to be found-one-and-done,
+where the goal is to allow user to perform common statistical calculation without
+worrying about entire package structure or its dependency.
 
-Full-featured frameworks earn their keep once an organization commits to the
-ecosystem end to end. Short of that commitment they are overhead, and every one
-of them charges a learning curve up front. Analysis conventions also differ by
-organization, and bending to several sponsors' standards at once is usually
-infeasible, or gets done halfway. **clinest** takes the other route. It drops
-into an existing workflow wherever it is needed, and it leaves the estimator in
-plain sight instead of behind a modeling interface.
+Full-featured reporting frameworks are a good fit for organizations that adopt them end to end: once the whole pipeline speaks the same conventions, 
+the framework carries a lot of weight. That commitment is what makes them pay off, and it is also what makes them a poor fit elsewhere.
+If you work across several sponsors, their analysis conventions will differ, and a framework built around one set of conventions has to be 
+worked around for the others. There is also a learning curve to absorb before any of it pays back, and keeping up with how individual updates
+affect downstream is daunting, especially when you need to comeback to the analyses after years, be it DSMB review or information request.
 
-Four rules keep it that way:
+**clinest** takes the other route. It drops into an existing workflow wherever it is needed, and it returns 
+the result in plain sight instead of behind a modeling interface or fancy object class. When you come back, you would only need to look at the
+change-log of that specific function.
 
-* Plain functions. No class hierarchy to construct, no framework to adopt, so
+Design choices are:
+
+* Transparent. No class hierarchy to construct, no framework to adopt, so
   the return value fits into whatever workflow is already in place
-* Dependencies limited to base R and default-installation packages
-* Every estimator documented down to the variant and cross-checked against SAS
-  and the established R implementations, so the results can be defended and
-  reproduced
-* Input checks that mean something. Unintended coercion and unexpected input
-  stop at the door rather than flowing through to the output
+* Simplicity. Dependencies are limited to base R and default-installation packages
+* Methodological. Functions should be chosen by intended methodology,
+  not available function that shares the similar name. Functions are documented
+  with corresponding literature and compared SAS and the established R implementations,
+  so the results can be defended and reproduced
+* Scrutiny. Unintended coercion and unexpected input are
+  are carefully managed instead of producing a plausible-looking number
 
 ---
 
