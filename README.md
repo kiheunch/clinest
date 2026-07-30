@@ -20,7 +20,7 @@ affect downstream is daunting, especially when you need to comeback to the analy
 
 **clinest** takes the other route. It drops into an existing workflow wherever it is needed, and it returns 
 the result in plain sight instead of behind a modeling interface or fancy object class. Something you can casually remember
-when needed, use a single function without affecting your entire workflow, and call it a day.
+when needed, use a single function without affecting your entire workflow, and call it a day, while comfortable coming back to it years down the line.
 
 Design choices are:
 
